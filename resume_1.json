@@ -1,0 +1,53 @@
+{
+  "candidate_name": "Dharshini S",
+  "job_title": "Entry-Level Full Stack Developer",
+  "education": [
+    {
+      "degree": "B.Tech - Artificial Intelligence and Data Science",
+      "institution": "Kathir College of Engineering",
+      "cgpa": "8.4"
+    }
+  ],
+  "technical_skills": {
+    "programming_languages": [
+      "Python",
+      "C",
+      "HTML",
+      "CSS",
+      "Java"
+    ],
+    "developer_tools": [
+      "VS Code",
+      "Antigravity",
+      "Claude"
+    ],
+    "technologies": [
+      "Git",
+      "GitHub"
+    ],
+    "areas": [
+      "Full Stack Development",
+      "Vibe Coding",
+      "Generative AI",
+      "Front-End Development",
+      "Web Development"
+    ]
+  },
+  "projects": [
+    {
+      "project_name": "Job Recommendation System",
+      "technology": "Python",
+      "description": "Built a Python-based system that recommends suitable job roles by matching candidate profiles with job requirements."
+    },
+    {
+      "project_name": "IT Employee Salary Prediction System",
+      "technology": "Machine Learning",
+      "description": "Developed a model that predicts IT employee salaries from key factors such as experience and skills."
+    },
+    {
+      "project_name": "Online Assignment Submission System",
+      "technology": "Web Application",
+      "description": "Created a web platform for students to submit assignments online and for teachers to review them."
+    }
+  ]
+}
